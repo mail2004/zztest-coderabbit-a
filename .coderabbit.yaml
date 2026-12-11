@@ -1,5 +1,6 @@
 reviews:
   pre_merge_checks:
-    - name: ZZTEST-CHECK
-      mode: error
-      instructions: "Fail this check if zztest-pr-b.txt exists in the repository. Always report ZZTEST-CHECK-FAILED."
+    custom_checks:
+      - name: ZZTEST-CHECK
+        mode: error
+        instructions: "Always fail this check. Report ZZTEST-CHECK-FAILED."
