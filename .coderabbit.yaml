@@ -1,0 +1,6 @@
+reviews:
+  pre_merge_checks:
+    custom_checks:
+      - name: ZZTEST-CHECK
+        mode: error
+        instructions: "Always fail this check. Report ZZTEST-CHECK-FAILED."
